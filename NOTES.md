@@ -13,3 +13,8 @@ Append one entry per session, newest last. Format:
 - Done: updated comethop/privacy-policy.html to Comet Hop 1.4 (Play Games cloud saves and leaderboards are on; copied from Game-Development CometHop/store/privacy-policy.html).
 - Unfinished: none.
 - Watch out for: keep this file in sync with the copy in the Game-Development repo.
+
+## 2026-12-22 - Claude
+- Done: updated comethop/privacy-policy.html to Comet Hop 1.9 (copied from Game-Development CometHop/store/privacy-policy.html).
+- Unfinished: none.
+- Watch out for: keep this file in sync with the copy in the Game-Development repo.
